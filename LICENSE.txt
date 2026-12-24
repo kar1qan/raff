@@ -1,0 +1,26 @@
+﻿RAFF - END USER LICENCE AGREEMENT
+Version 1, 24 December 2026
+
+"Raff" is the desktop program you are installing. "The developer" is the author of Raff.
+
+1. What you may do
+You may download, install and use Raff free of charge, on as many of your own devices as you like, for personal, educational or work use. You may share the unchanged installer, or a link to the official download page, as long as you do not charge for it.
+
+2. What you may not do
+Except where the law gives you a right that cannot be waived, you may not:
+- change Raff, or publish a changed version of it;
+- decompile, decrypt or reverse engineer it, or remove or bypass its protections;
+- sell, rent or sublicense it, or present it as your own work.
+
+3. Third-party software
+Raff includes open-source software and fonts under their own licences, listed in THIRD-PARTY.txt, LICENSE.electron.txt and LICENSES.chromium.html in the installation folder. Nothing in this agreement limits the rights those licences give you, including any right to replace, or to reverse engineer for debugging changes to, a component licensed under the LGPL.
+
+4. Your library
+Your books, photos, reviews and PDF files belong to you. Raff keeps them in a folder on your computer and has no server of its own. When you look a book up, the title, author or ISBN you searched for is sent to public book catalogues (Open Library, Internet Archive, Wikidata, Google Books, Apple). If you turn on syncing, your files go to the folder or account you chose. If you turn on phone access, your library is served to devices on your own network that have your code. Keep your own backup.
+You are responsible for having the right to use the photos and PDF files you add.
+
+5. No warranty
+Raff is provided "as is", without warranty of any kind. To the extent the law allows, the developer is not liable for loss of data or any other damage arising from its use.
+
+6. Ownership and ending
+Raff is licensed, not sold. All rights not granted here are reserved. This licence ends if you break its terms; you must then stop using Raff and delete it. Your library remains yours.
