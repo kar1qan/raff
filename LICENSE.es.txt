@@ -1,0 +1,26 @@
+RAFF - CONTRATO DE LICENCIA DE USUARIO FINAL
+Versión 1, 24 de diciembre de 2026
+
+"Raff" es el programa de escritorio que estás instalando. "El desarrollador" es el autor de Raff.
+
+1. Lo que puedes hacer
+Puedes descargar, instalar y usar Raff gratis, en todos los dispositivos propios que quieras, para uso personal, educativo o profesional. Puedes compartir el instalador sin modificar, o un enlace a la página oficial de descarga, siempre que no cobres por ello.
+
+2. Lo que no puedes hacer
+Salvo que la ley te conceda un derecho irrenunciable, no puedes:
+- modificar Raff ni publicar una versión modificada;
+- descompilarlo, descifrarlo ni aplicarle ingeniería inversa, ni quitar o eludir sus protecciones;
+- venderlo, alquilarlo o sublicenciarlo, ni presentarlo como obra tuya.
+
+3. Software de terceros
+Raff incluye software y tipos de letra de código abierto con sus propias licencias, enumeradas en THIRD-PARTY.txt, LICENSE.electron.txt y LICENSES.chromium.html, en la carpeta de instalación. Nada de este contrato limita los derechos que te conceden esas licencias, incluido cualquier derecho a sustituir un componente con licencia LGPL o a aplicarle ingeniería inversa para depurar cambios en él.
+
+4. Tu biblioteca
+Tus libros, fotos, reseñas y archivos PDF te pertenecen. Raff los guarda en una carpeta de tu equipo y no tiene servidor propio. Cuando buscas un libro, el título, el autor o el ISBN que buscaste se envía a catálogos públicos de libros (Open Library, Internet Archive, Wikidata, Google Books, Apple). Si activas la sincronización, tus archivos van a la carpeta o cuenta que elegiste. Si activas el acceso desde el teléfono, tu biblioteca se ofrece a los dispositivos de tu propia red que tengan tu código. Guarda tu propia copia de seguridad.
+Eres responsable de tener derecho a usar las fotos y los archivos PDF que añadas.
+
+5. Sin garantía
+Raff se ofrece "tal cual", sin garantía de ningún tipo. En la medida en que la ley lo permita, el desarrollador no responde por la pérdida de datos ni por ningún otro daño derivado de su uso.
+
+6. Propiedad y finalización
+Raff se concede bajo licencia, no se vende. Se reservan todos los derechos no concedidos aquí. Esta licencia termina si incumples sus condiciones; en ese caso debes dejar de usar Raff y eliminarlo. Tu biblioteca sigue siendo tuya.

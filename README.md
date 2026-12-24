@@ -46,7 +46,7 @@ Raff keeps that. You photograph your own copy, front, spine and back, and it sta
 To make sure your download is the original, compare its fingerprint with the SHA-256 written in the release notes:
 
 ```powershell
-Get-FileHash .\Raff-Setup-0.5.0.exe
+Get-FileHash .\Raff-Setup-0.6.0.exe
 ```
 
 ## Your first book
@@ -92,12 +92,12 @@ The full list of open-source parts and their licences is in [THIRD-PARTY.txt](TH
 
 **Is there a version for Mac, Linux, Android or iPhone?** Not now. The program runs on Windows, and phones open the library through the browser.
 
-**Which languages does the app speak?** Arabic and English in this version. Spanish and Simplified Chinese are coming in the next update, so the app will speak all four languages of this page.
+**Which languages does the app speak?** English, Arabic, Spanish and Simplified Chinese. Raff opens in the language of your system when it is one of these, and you can change it in **Settings › Appearance**.
 
 **Something is wrong, or missing?** [Open an issue](../../issues) and say which version you have (**Settings › About**) and what you did before it happened. Please don't attach private photos or files.
 
 ## Licence
 
-© 2026 kar1qan. All rights reserved. Free to use under the [end user licence agreement](LICENSE.txt) ([العربية](LICENSE.ar.txt)). You may share the unchanged installer free of charge; you may not modify, sell or reverse engineer Raff, except where the law gives you that right.
+© 2026 kar1qan. All rights reserved. Free to use under the [end user licence agreement](LICENSE.txt) ([العربية](LICENSE.ar.txt), [Español](LICENSE.es.txt), [简体中文](LICENSE.zh-CN.txt)). You may share the unchanged installer free of charge; you may not modify, sell or reverse engineer Raff, except where the law gives you that right.
 
 Book covers in the pictures belong to their publishers and artists.

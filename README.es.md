@@ -29,7 +29,7 @@ Raff conserva eso. Fotografías tu propio ejemplar, la portada, el lomo y la con
 | **Un libro que puedes girar** | Mira la portada, el lomo y la contraportada, y ábrelo: tu reseña está en la primera página. |
 | **Reseñas y notas** | Puntúa, escribe a pantalla completa y sin distracciones, guarda citas con su número de página y exporta a Word, PDF o texto sin formato. |
 | **Leer un PDF** | Adjunta un PDF a un libro y léelo en la aplicación pasando las páginas, de izquierda a derecha o de derecha a izquierda. |
-| **Ordena a tu gusto** | Arrastra los libros por los estantes, muestra la portada o el lomo, pon nombre a tus estantes y elige entre ocho acabados con luz de día o de tarde. |
+| **Ordena a tu gusto** | Arrastra los libros por los estantes, muestra la portada o el lomo, pon nombre a tus estantes y elige entre ocho acabados con luz de día o de noche. |
 | **En el móvil** | Abre toda tu biblioteca en el navegador del móvil a través de tu propia red Wi-Fi. |
 | **Buscar** | Por título, autor o tus propias notas. En la estantería solo quedan los libros que coinciden. |
 
@@ -41,29 +41,27 @@ Raff conserva eso. Fotografías tu propio ejemplar, la portada, el lomo y la con
 
 1. Abre la [última versión](../../releases/latest) y descarga `Raff-Setup-….exe` (unos 115 MB).
 2. Ejecútalo. Windows puede mostrar **«Windows protegió su PC»**, porque el instalador no está firmado con un certificado de pago. Si lo descargaste desde esta página, elige **Más información** y luego **Ejecutar de todas formas**.
-3. Acepta el acuerdo (en inglés o árabe), elige una carpeta y abre Raff.
+3. Acepta el acuerdo, elige una carpeta y abre Raff.
 
 Para comprobar que tu descarga es la original, compara su huella con el valor SHA-256 que aparece en las notas de la versión:
 
 ```powershell
-Get-FileHash .\Raff-Setup-0.5.0.exe
+Get-FileHash .\Raff-Setup-0.6.0.exe
 ```
 
 ## Tu primer libro
 
-Por ahora la aplicación está en inglés y árabe; estos son los nombres de los botones en inglés.
-
-1. Elige **Add book** y después **Take photos with phone**.
+1. Elige **Añadir libro** y después **Hacer fotos con el teléfono**.
 2. Escanea el código con el móvil. Los dos dispositivos deben estar en la misma red Wi-Fi.
 3. Fotografía la portada, el lomo y la contraportada. Revisa los bordes en el ordenador.
-4. Escribe el título y elige **Look up** para completar el autor, las páginas y el tamaño.
-5. Elige **Add to shelf**.
+4. Escribe el título y elige **Buscar** para completar el autor, las páginas y el tamaño.
+5. Elige **Poner en el estante**.
 
 ## Tu biblioteca en el móvil
 
 <p align="center"><img src="images/phone.jpg" alt="La biblioteca en el navegador del móvil" width="720"></p>
 
-En **Settings › Phone**, activa el acceso y escanea el código. No hay que instalar nada en el móvil. El enlace funciona mientras Raff esté abierto en el ordenador. Si el Firewall de Windows pregunta, permite las redes privadas.
+En **Ajustes › Teléfono**, activa el acceso y escanea el código. No hay que instalar nada en el móvil. El enlace funciona mientras Raff esté abierto en el ordenador. Si el Firewall de Windows pregunta, permite las redes privadas.
 
 ## Privacidad y dónde se guardan tus libros
 
@@ -94,12 +92,12 @@ La lista completa de componentes de código abierto y sus licencias está en [TH
 
 **¿Hay versión para Mac, Linux, Android o iPhone?** Por ahora no. El programa funciona en Windows, y los móviles abren la biblioteca en el navegador.
 
-**¿En qué idiomas está la aplicación?** En esta versión, en árabe e inglés. El español y el chino simplificado llegarán en la próxima actualización, así que la aplicación hablará los cuatro idiomas de esta página.
+**¿En qué idiomas está la aplicación?** En español, inglés, árabe y chino simplificado. Raff se abre en el idioma de tu sistema si es uno de estos, y puedes cambiarlo en **Ajustes › Apariencia**.
 
-**¿Algo falla o falta?** [Abre una incidencia](../../issues) e indica tu versión (**Settings › About**) y qué hiciste antes de que ocurriera. No adjuntes fotos ni archivos privados.
+**¿Algo falla o falta?** [Abre una incidencia](../../issues) e indica tu versión (**Ajustes › Acerca de**) y qué hiciste antes de que ocurriera. No adjuntes fotos ni archivos privados.
 
 ## Licencia
 
-© 2026 kar1qan. Todos los derechos reservados. Uso gratuito según el [acuerdo de licencia de usuario final](LICENSE.txt) (en inglés; [en árabe](LICENSE.ar.txt)). Puedes compartir gratis el instalador sin modificar; no puedes modificar, vender ni aplicar ingeniería inversa a Raff, salvo cuando la ley te dé ese derecho.
+© 2026 kar1qan. Todos los derechos reservados. Uso gratuito según el [acuerdo de licencia de usuario final](LICENSE.es.txt). Puedes compartir gratis el instalador sin modificar; no puedes modificar, vender ni aplicar ingeniería inversa a Raff, salvo cuando la ley te dé ese derecho.
 
 Las portadas que aparecen en las imágenes pertenecen a sus editoriales y artistas.
