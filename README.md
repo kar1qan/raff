@@ -29,12 +29,15 @@ Raff keeps that. You photograph your own copy, front, spine and back, and it sta
 | **A book you can turn** | See the front, spine and back, then open it: your review is on the first page. |
 | **Reviews and notes** | Rate, write in a quiet full-screen room, collect quotes with page numbers, and export to Word, PDF or plain text. |
 | **Read a PDF** | Attach a PDF to a book and read it in the app with turning pages, left to right or right to left. |
-| **Arrange it your way** | Drag books along the shelves, face the cover or the spine outwards, name your shelves, and choose one of eight finishes in day or evening light. |
+| **Arrange it your way** | Drag books along the shelves; stand, lean or lay them flat; or arrange a whole shelf in one click, as a row, in stacks or mixed. Name your shelves, and choose one of eight finishes in day or evening light. |
+| **Boxes, not a bin** | A book you take off the shelf goes into a cardboard box with its photos and notes. Bring it back whenever you like. |
+| **Listen** | Play free recordings of public-domain books from LibriVox, or a YouTube recording in YouTube's own player. |
 | **On your phone** | Open the whole library in your phone's browser over your own Wi-Fi. |
 | **Search** | By title, author or your own notes. Only the matching books stay on the shelf. |
 
 <p align="center"><img src="images/crop.jpg" alt="Cropping a cover photo by its four corners" width="49%"> <img src="images/review.jpg" alt="An open book with a review on its first page" width="49%"></p>
-<p align="center"><img src="images/ring.jpg" alt="The ring of options around a book" width="49%"> <img src="images/reader.jpg" alt="Reading a PDF as an open book" width="49%"></p>
+<p align="center"><img src="images/menu.jpg" alt="The options of a book, in a glass sheet beside it" width="49%"> <img src="images/reader.jpg" alt="Reading a PDF as an open book" width="49%"></p>
+<p align="center"><img src="images/arrange.jpg" alt="Books arranged in stacks with one click" width="49%"> <img src="images/boxes.jpg" alt="Cardboard boxes holding the books taken off the shelves" width="49%"></p>
 <p align="center"><img src="images/finishes.jpg" alt="The eight shelf finishes" width="99%"></p>
 
 ## Install
@@ -46,7 +49,7 @@ Raff keeps that. You photograph your own copy, front, spine and back, and it sta
 To make sure your download is the original, compare its fingerprint with the SHA-256 written in the release notes:
 
 ```powershell
-Get-FileHash .\Raff-Setup-0.6.0.exe
+Get-FileHash .\Raff-Setup-0.9.0.exe
 ```
 
 ## Your first book
@@ -59,7 +62,7 @@ Get-FileHash .\Raff-Setup-0.6.0.exe
 
 ## Your library on your phone
 
-<p align="center"><img src="images/phone.jpg" alt="The library in a phone browser" width="720"></p>
+<p align="center"><img src="images/phone.jpg" alt="Raff on a phone: shelves, books, reading and the options of a book" width="720"></p>
 
 In **Settings › Phone**, turn on access and scan the code. There is nothing to install on the phone. The link works while Raff is open on the computer. If Windows Firewall asks, allow private networks.
 
@@ -67,7 +70,8 @@ In **Settings › Phone**, turn on access and scan the code. There is nothing to
 
 - Your library is an ordinary folder on your computer: `Documents\Raff Library`. It stays there if you update or remove Raff.
 - Raff has no server, no account, no ads and no tracking.
-- When you look up a book, its title, author or ISBN is sent to public catalogues: Open Library, Internet Archive, Wikidata, Google Books and Apple Books. You can turn off automatic lookup.
+- When you look up a book, its title, author or ISBN is sent to public catalogues: Open Library, Internet Archive, Wikidata and Apple Books, and Google Books if you add your own key. You can turn off automatic lookup.
+- When you search for an audiobook, your search words are sent to archive.org. If you add a YouTube recording, it plays from YouTube, under YouTube's own terms.
 - Syncing is optional and off at first. It goes through a folder you already share between devices (such as OneDrive or Dropbox) or through your own Google Drive.
 - Phone access is optional too. Your library is then served on your own network, only to devices that have your code.
 - Raff keeps earlier copies of the library, and can keep a second copy in another folder or drive.

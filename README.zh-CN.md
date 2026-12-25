@@ -29,12 +29,15 @@ Raff 保留了这些特点。你拍下自己那本书的封面、书脊和封底
 | **可以转动的书** | 查看封面、书脊和封底，再把书打开：你的书评就在第一页。 |
 | **书评与笔记** | 打分，在安静的全屏模式中写作，收集带页码的摘录，并导出为 Word、PDF 或纯文本。 |
 | **阅读 PDF** | 为书附上 PDF，在软件里翻页阅读，可以从左到右，也可以从右到左。 |
-| **随心摆放** | 在书架上拖动书籍，让封面或书脊朝外，给每层书架命名，并从八种书架外观中选择，配合白天或夜晚的光线。 |
+| **随心摆放** | 在书架上拖动书籍，让它们直立、倚靠或平放；也可以一键排列整层书架：直立成排、成摞或混搭。给每层书架命名，并从八种书架外观中选择，配合白天或夜晚的光线。 |
+| **用纸箱代替删除** | 从书架上取下的书会连同照片和笔记收进纸箱，随时可以放回。 |
+| **收听** | 播放 LibriVox 的公共领域图书免费录音，或在 YouTube 官方播放器中播放 YouTube 上的录音。 |
 | **在手机上** | 通过自己的 Wi-Fi，在手机浏览器中打开整座书房。 |
 | **搜索** | 按书名、作者或自己的笔记搜索，书架上只留下匹配的书。 |
 
 <p align="center"><img src="images/crop.jpg" alt="按四个角裁剪封面照片" width="49%"> <img src="images/review.jpg" alt="打开的书，第一页是书评" width="49%"></p>
-<p align="center"><img src="images/ring.jpg" alt="围绕书籍的环形选项" width="49%"> <img src="images/reader.jpg" alt="像翻开的书一样阅读 PDF" width="49%"></p>
+<p align="center"><img src="images/menu.jpg" alt="书旁玻璃面板中的图书选项" width="49%"> <img src="images/reader.jpg" alt="像翻开的书一样阅读 PDF" width="49%"></p>
+<p align="center"><img src="images/arrange.jpg" alt="一键把书排成几摞" width="49%"> <img src="images/boxes.jpg" alt="收着从书架取下的书的纸箱" width="49%"></p>
 <p align="center"><img src="images/finishes.jpg" alt="八种书架外观" width="99%"></p>
 
 ## 安装
@@ -46,7 +49,7 @@ Raff 保留了这些特点。你拍下自己那本书的封面、书脊和封底
 要确认下载的是原版文件，请将它的校验值与版本说明中的 SHA-256 进行比较：
 
 ```powershell
-Get-FileHash .\Raff-Setup-0.6.0.exe
+Get-FileHash .\Raff-Setup-0.9.0.exe
 ```
 
 ## 添加第一本书
@@ -59,7 +62,7 @@ Get-FileHash .\Raff-Setup-0.6.0.exe
 
 ## 在手机上查看书房
 
-<p align="center"><img src="images/phone.jpg" alt="手机浏览器中的书房" width="720"></p>
+<p align="center"><img src="images/phone.jpg" alt="手机上的 Raff：书架、图书、阅读和图书选项" width="720"></p>
 
 在 **设置 › 手机**中开启访问并扫描二维码。手机上不需要安装任何东西。只要电脑上的 Raff 开着，链接就能使用。如果 Windows 防火墙询问，请允许专用网络。
 
@@ -67,7 +70,8 @@ Get-FileHash .\Raff-Setup-0.6.0.exe
 
 - 你的书房是电脑上的一个普通文件夹：`Documents\Raff Library`。更新或卸载 Raff 后，它仍会保留。
 - Raff 没有服务器、账号、广告或跟踪。
-- 查找书籍信息时，书名、作者或 ISBN 会发送到公开书目：Open Library、Internet Archive、Wikidata、Google Books 和 Apple Books。你可以关闭自动查找。
+- 查找书籍信息时，书名、作者或 ISBN 会发送到公开书目：Open Library、Internet Archive、Wikidata 和 Apple Books；如果你添加了自己的密钥，还包括 Google Books。你可以关闭自动查找。
+- 搜索有声书时，搜索词会发送到 archive.org。如果添加 YouTube 录音，它会从 YouTube 播放，并遵循 YouTube 的条款。
 - 同步是可选功能，默认关闭。它使用你的设备已经共享的文件夹（例如 OneDrive 或 Dropbox），或你自己的 Google Drive。
 - 手机访问同样是可选功能。开启后，书房只在你自己的网络中提供，并且只对持有你的二维码的设备开放。
 - Raff 会保留书房的早期副本，也可以在另一个文件夹或磁盘中保存第二份副本。
